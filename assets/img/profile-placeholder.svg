@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12d640"/>
+      <stop offset="1" stop-color="#0d7a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#09203a"/>
+  <circle cx="200" cy="200" r="150" fill="url(#pg)" opacity="0.15"/>
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#12d640" stroke-width="4" opacity="0.5"/>
+  <text x="200" y="230" font-family="Poppins, Arial, sans-serif" font-size="130" font-weight="700" fill="#12d640" text-anchor="middle">HC</text>
+</svg>
