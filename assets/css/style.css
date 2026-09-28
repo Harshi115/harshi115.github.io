@@ -279,8 +279,12 @@ h1, h2, h3, h4, h5, h6 {
   background: #09203a;
 }
 
-#header.header-top .social-links, #header.header-top h2 {
+#header.header-top .social-links, #header.header-top h2, #header.header-top .hero-tagline {
   display: none;
+}
+
+#header.header-top .hero-cta {
+  display: none !important;
 }
 
 #header.header-top h1 {

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1270 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1270" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#102544"/>
+      <stop offset="1" stop-color="#0a1b30"/>
+    </linearGradient>
+  </defs>
+  <rect width="1270" height="600" fill="url(#bg)"/>
+  <g fill="#1c3a5e" opacity="0.5">
+    <circle cx="80" cy="80" r="3"/><circle cx="140" cy="80" r="3"/><circle cx="200" cy="80" r="3"/>
+    <circle cx="1090" cy="520" r="3"/><circle cx="1150" cy="520" r="3"/><circle cx="1210" cy="520" r="3"/>
+  </g>
+  <g transform="translate(635,225)">
+    <circle r="105" fill="none" stroke="#00cec9" stroke-width="5" opacity="0.55"/>
+    <circle r="88" fill="#00cec9" opacity="0.12"/>
+    <g stroke="#00cec9" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      
+          <circle cx="-25" cy="-38" r="18"/>
+          <path d="M -55 30 v -8 a 30 24 0 0 1 60 0 v 8"/>
+          <circle cx="30" cy="-30" r="14"/>
+          <path d="M 5 30 v -6 a 24 20 0 0 1 48 0 v 6"/>
+        
+    </g>
+  </g>
+  <text x="635" y="410" font-family="Poppins, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff" text-anchor="middle">Employee Management System</text>
+  <text x="635" y="450" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#9fb3c8" text-anchor="middle">Spring Boot · React · PostgreSQL</text>
+</svg>
