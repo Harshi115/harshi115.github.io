@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#0b1e33"/>
+  <circle cx="150" cy="82" r="34" fill="none" stroke="#12d640" stroke-width="6"/>
+  <path d="M136 82 L147 93 L166 70" fill="none" stroke="#12d640" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="142" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">AI Fluency</text>
+  <text x="150" y="164" font-family="Arial, sans-serif" font-size="14" fill="#b7c3d1" text-anchor="middle">Anthropic</text>
+</svg>
