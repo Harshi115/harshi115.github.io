@@ -16,7 +16,7 @@
   function initGrid(grid, known) {
     if (!grid || !window.Isotope) return null;
     if (known) { known.layout(); return known; }
-    return new Isotope(grid, {itemSelector: '.portfolio-item',layoutMode:'fitRows',transitionDuration:reduced.matches ? 0 : '0.25s'});
+    return new Isotope(grid, {itemSelector: '.portfolio-item',layoutMode:'fitRows',isJQueryFiltering:false,transitionDuration:reduced.matches ? 0 : '0.25s'});
   }
   function matchesProject(card) {
     var q = search ? search.value.trim().toLowerCase() : '';
