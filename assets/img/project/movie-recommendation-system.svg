@@ -19,6 +19,6 @@
         
     </g>
   </g>
-  <text x="635" y="410" font-family="Poppins, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff" text-anchor="middle">Movie Recommendation System</text>
-  <text x="635" y="450" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#9fb3c8" text-anchor="middle">Collaborative Filtering · Python · Pandas</text>
+  <text x="635" y="410" font-family="Poppins, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff" text-anchor="middle">CineScope · Movie Discovery</text>
+  <text x="635" y="450" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#9fb3c8" text-anchor="middle">TF-IDF · Cosine Similarity · Streamlit</text>
 </svg>
