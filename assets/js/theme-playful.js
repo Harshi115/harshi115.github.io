@@ -66,6 +66,11 @@
   }
   function knownSection(id){return id==='header'||sections.some(function(s){return s.id===id;});}
   function show(id,push,highlight) {
+    // Keep previously shared Links URLs working after consolidating into Contact.
+    if(id==='links'||id==='contact') {
+      id='contacts';
+      if(!push && location.hash!=='#contacts') history.replaceState(null,'','#contacts');
+    }
     if(!knownSection(id)) id='header';
     current=id;header.classList.toggle('header-top',id!=='header');
     sections.forEach(function(s){var active=s.id===id;s.classList.toggle('section-show',active);s.inert=!active;s.setAttribute('aria-hidden',String(!active));});
