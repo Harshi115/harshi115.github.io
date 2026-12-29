@@ -32,6 +32,7 @@
   <link href="assets/css/style.css" rel="stylesheet">
   <link href="assets/css/theme-playful.css" rel="stylesheet">
   <link href="assets/css/sections-plus.css" rel="stylesheet">
+  <link href="assets/css/about-contact.css" rel="stylesheet">
 
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -107,7 +108,6 @@
           <li><a href="#portfolio"> <span>Projects</span></a></li>
           <li><a href="#skills"> <span>Skills</span></a></li>
           <li><a href="https://drive.google.com/file/d/12tlcijEJiGDUxhW-vuMd7hvV72mzi8Py/view?usp=drivesdk" target="_blank" rel="noopener"> <span>Resume</span></a></li>
-          <li><a href="#links"> <span>Links</span></a></li>
           <li><a href="#contacts"> <span>Contact</span></a></li>
 
         </ul>
@@ -129,135 +129,97 @@
   </header><!-- End Header -->
 
   <!-- ======= About Section ======= -->
-  <section id="about" class="about">
-
-    <!-- ======= About Me ======= -->
-    <div class="about-me container">
-
-      <div class="section-title">
-        <h2>About</h2>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-4" data-aos="fade-right">
-          <img src="assets/img/profile-placeholder.svg" class="img-fluid" alt="Harshita Chaturvedi" style="max-width:280px;margin:0 auto;display:block;border-radius:12px;">
+  <section id="about" class="about" aria-labelledby="about-heading">
+  <div class="container section-wide about-page">
+    <div class="section-title"><h2>About</h2></div>
+    <div class="ac-intro-grid">
+      <article class="ac-story ac-surface">
+        <div class="ac-story-top">
+          <span class="ac-role"><span aria-hidden="true"></span> Software Engineer</span>
+          <span class="ac-avatar" aria-hidden="true">HC<span></span></span>
         </div>
-        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-          <p>I’m Harshita Chaturvedi, a Software Engineer currently building production web applications at Triaksha Automation Technologies, with expertise in full-stack development, headless CMS architecture, and cloud technologies. I have built projects ranging from AI SaaS platforms and job portals to real-time voice assistants, focusing on performance, scalability, and user experience. I’m passionate about solving real-world problems through technology and continuously improving my skills.
-          </p>
-          <div class="row">
-            <div class="col-lg-6">
-              <ul>
-                <li><i class="icofont-rounded-right"></i> <strong>Education:</strong> MCA, Banasthali Vidyapith</li>
-              </ul>
+        <h2 id="about-heading">Hi, I’m Harshita<span>.</span></h2>
+        <h3>Building thoughtful software, from idea to deployment.</h3>
+        <p>I’m a full-stack developer with an MCA from Banasthali Vidyapith. I enjoy turning complex requirements into intuitive web experiences, whether that means building a responsive frontend, designing a reliable API, or creating a CMS-powered application.</p>
+        <p>My projects also explore AI and machine learning, from movie recommendations and résumé classification to speech-based tools. I like learning by building, testing, and making things a little better every day.</p>
+        <div class="ac-story-tags" aria-label="Professional interests">
+          <span><i class="ri-code-s-slash-line" aria-hidden="true"></i> Full-stack development</span>
+          <span><i class="ri-database-2-line" aria-hidden="true"></i> Headless CMS</span>
+          <span><i class="ri-cpu-line" aria-hidden="true"></i> AI &amp; ML</span>
+        </div>
+      </article>
+
+      <article class="ac-focus ac-surface" data-ac-focus data-focus="fullstack" aria-labelledby="focus-heading">
+        <div class="ac-focus-head">
+          <div><h3 id="focus-heading">What I build</h3><p>Explore my three areas of interest.</p></div>
+          <i class="ri-function-line ac-focus-mark" aria-hidden="true"></i>
+        </div>
+        <div class="ac-focus-controls" role="group" aria-label="Explore my development areas">
+          <button type="button" data-about-focus="fullstack" aria-pressed="true" aria-controls="about-focus-fullstack">Full stack</button>
+          <button type="button" data-about-focus="cms" aria-pressed="false" aria-controls="about-focus-cms">CMS &amp; commerce</button>
+          <button type="button" data-about-focus="ai" aria-pressed="false" aria-controls="about-focus-ai">AI &amp; ML</button>
+        </div>
+        <div id="about-focus-fullstack" class="ac-focus-content" data-about-panel="fullstack">
+          <div class="ac-stack-scene" role="img" aria-label="Three-dimensional stack: React, Next.js, Node.js and databases">
+            <div class="ac-stack-grid" aria-hidden="true"></div>
+            <div class="ac-stack-layers" aria-hidden="true">
+              <div class="ac-layer ac-layer-back"><i class="ri-database-2-line"></i><span>Data</span></div>
+              <div class="ac-layer ac-layer-middle"><i class="ri-braces-line"></i><span>Node.js</span></div>
+              <div class="ac-layer ac-layer-front"><i class="ri-code-box-line"></i><span>React / Next.js</span></div>
             </div>
-            <div class="col-lg-6">
-              <ul>
-                <li><i class="icofont-rounded-right"></i> <strong>City:</strong> Bharatpur Rajasthan</li>
-                <li><i class="icofont-rounded-right"></i> <strong>Email:</strong> harshita.chaturvedi2002@gmail.com</li>
-              </ul>
+            <span class="ac-stack-orb ac-stack-orb-a" aria-hidden="true"></span><span class="ac-stack-orb ac-stack-orb-b" aria-hidden="true"></span>
+          </div>
+          <h4>End-to-end web applications</h4>
+          <p>Responsive interfaces, REST APIs and database-backed features that work together. Projects include Job Portal and QuickAI.</p>
+          <div class="ac-stack-chips"><span>React</span><span>Next.js</span><span>Node.js</span><span>MongoDB</span></div>
+        </div>
+        <div id="about-focus-cms" class="ac-focus-content" data-about-panel="cms" hidden>
+          <div class="ac-stack-scene" role="img" aria-label="Three-dimensional stack: storefront, Medusa and Strapi">
+            <div class="ac-stack-grid" aria-hidden="true"></div>
+            <div class="ac-stack-layers" aria-hidden="true">
+              <div class="ac-layer ac-layer-back"><i class="ri-database-2-line"></i><span>Strapi CMS</span></div>
+              <div class="ac-layer ac-layer-middle"><i class="ri-shopping-bag-3-line"></i><span>Medusa</span></div>
+              <div class="ac-layer ac-layer-front"><i class="ri-window-line"></i><span>Storefront</span></div>
             </div>
+            <span class="ac-stack-orb ac-stack-orb-a" aria-hidden="true"></span><span class="ac-stack-orb ac-stack-orb-b" aria-hidden="true"></span>
           </div>
-          <a href="https://drive.google.com/file/d/12tlcijEJiGDUxhW-vuMd7hvV72mzi8Py/view?usp=drivesdk" target="_blank" rel="noopener" style="display:inline-block;margin-top:20px;background:#12d640;color:#09203a;padding:12px 26px;border-radius:50px;font-weight:600;text-decoration:none;"><i class="icofont-download"></i> View Resume</a>
+          <h4>Content-driven experiences</h4>
+          <p>Reusable content models, flexible storefronts and integrations that let teams manage and publish content without redeploying the frontend.</p>
+          <div class="ac-stack-chips"><span>Strapi</span><span>Medusa</span><span>REST APIs</span><span>Next.js</span></div>
         </div>
+        <div id="about-focus-ai" class="ac-focus-content" data-about-panel="ai" hidden>
+          <div class="ac-stack-scene" role="img" aria-label="Three-dimensional stack: Python, machine learning and AI applications">
+            <div class="ac-stack-grid" aria-hidden="true"></div>
+            <div class="ac-stack-layers" aria-hidden="true">
+              <div class="ac-layer ac-layer-back"><i class="ri-database-2-line"></i><span>Data</span></div>
+              <div class="ac-layer ac-layer-middle"><i class="ri-cpu-line"></i><span>ML models</span></div>
+              <div class="ac-layer ac-layer-front"><i class="ri-lightbulb-line"></i><span>AI applications</span></div>
+            </div>
+            <span class="ac-stack-orb ac-stack-orb-a" aria-hidden="true"></span><span class="ac-stack-orb ac-stack-orb-b" aria-hidden="true"></span>
+          </div>
+          <h4>Intelligent applications</h4>
+          <p>Practical experiments in recommendations, text classification and speech processing. Explore CineScope, ResumeLens and Whisper Studio in my projects.</p>
+          <div class="ac-stack-chips"><span>Python</span><span>scikit-learn</span><span>NLP</span><span>Speech</span></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="ac-milestones" aria-label="Portfolio highlights">
+      <div class="ac-milestone ac-surface"><span class="ac-milestone-icon"><i class="ri-code-box-line" aria-hidden="true"></i></span><div><strong>13</strong><span>Featured projects</span></div></div>
+      <div class="ac-milestone ac-surface"><span class="ac-milestone-icon"><i class="ri-award-line" aria-hidden="true"></i></span><div><strong>13</strong><span>Certifications</span></div></div>
+      <div class="ac-milestone ac-surface"><span class="ac-milestone-icon"><i class="ri-book-open-line" aria-hidden="true"></i></span><div><strong>MCA</strong><span>Postgraduate degree</span></div></div>
+    </div>
+
+    <div class="ac-approach">
+      <h3>How I approach a project</h3>
+      <div class="ac-approach-grid">
+        <article class="ac-approach-card ac-surface"><span class="ac-approach-icon"><i class="ri-pencil-ruler-2-line" aria-hidden="true"></i></span><h4>Understand &amp; design</h4><p>Start with the problem, the user journey and a clear plan for what the application needs to do.</p></article>
+        <article class="ac-approach-card ac-surface"><span class="ac-approach-icon"><i class="ri-stack-line" aria-hidden="true"></i></span><h4>Build &amp; integrate</h4><p>Develop reusable components, connect the data, and keep the experience responsive and maintainable.</p></article>
+        <article class="ac-approach-card ac-surface"><span class="ac-approach-icon"><i class="ri-rocket-line" aria-hidden="true"></i></span><h4>Test &amp; improve</h4><p>Check edge cases, refine interactions, deploy, and keep iterating as I learn.</p></article>
       </div>
-
-    </div><!-- End About Me -->
-
-    <!-- ======= Quick Stats ======= -->
-    <div class="counts container">
-      <div class="row">
-        <div class="col-lg-3 col-md-6">
-          <div class="count-box">
-            <i class="icofont-code-alt"></i>
-            <span data-toggle="counter-up">13</span>
-            <p>Projects Built</p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-          <div class="count-box">
-            <i class="icofont-badge"></i>
-            <span data-toggle="counter-up">13</span>
-            <p>Certifications Earned</p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-          <div class="count-box">
-            <i class="icofont-laptop"></i>
-            <span data-toggle="counter-up">25</span>
-            <p>Technologies Used</p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-          <div class="count-box">
-            <i class="icofont-clock-time"></i>
-            <span data-toggle="counter-up">3</span>
-            <p>Years Coding</p>
-          </div>
-        </div>
-      </div>
-    </div><!-- End Quick Stats -->
-
-    <!-- ======= Interests ======= -->
-    <div class="interests container">
-
-      <div class="section-title">
-        <h2>Interests</h2>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-3 col-md-4">
-          <div class="icon-box">
-            <i class="ri-global-line" style="color: #ffbb2c;"></i>
-            <h3>Software Development</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-database-2-line" style="color: #5578ff;"></i>
-            <h3>Machine Learning</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-camera-3-line" style="color: #e80368;"></i>
-            <h3>Computer Vision</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
-          <div class="icon-box">
-            <i class="ri-english-input" style="color: #1c7d32;"></i>
-            <h3>Natural Language Processing</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-code-s-slash-fill" style="color: #28a745;"></i>
-            <h3>Software Engineering</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-bar-chart-box-line" style="color: #f1081f;"></i>
-            <h3>Visualization</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #47aeff;"></i>
-            <h3>Algorithms</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-image-line" style="color: #ffc107;"></i>
-            <h3>Image Processing</h3>
-          </div>
-        </div>
-      </div>
-
-    </div><!-- End Interests -->
-  </section><!-- End About Section -->
+    </div>
+  </div>
+</section><!-- End About Section -->
 
 
 
@@ -556,90 +518,70 @@
 
 
 
-  <!-- Start Links section -->
-  <section id="links" class="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Resume & Links</h2>
-      </div>
-      <div class="row">
-        <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://drive.google.com/file/d/12tlcijEJiGDUxhW-vuMd7hvV72mzi8Py/view?usp=drivesdk" target="_blank" rel="noopener"><div class="icon"><i class="icofont-page"></i></div></a>
-          <h4 class="title"><a href="https://drive.google.com/file/d/12tlcijEJiGDUxhW-vuMd7hvV72mzi8Py/view?usp=drivesdk" target="_blank" rel="noopener">Resume</a></h4>
-          <p class="description" style="color:#fff;">View my latest resume (PDF)</p>
-        </div>
-        <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="150">
-          <a href="https://github.com/Harshi115" target="_blank" rel="noopener"><div class="icon"><i class="icofont-brand-github"></i></div></a>
-          <h4 class="title"><a href="https://github.com/Harshi115" target="_blank" rel="noopener">GitHub</a></h4>
-          <p class="description" style="color:#fff;">Explore my open-source projects and code</p>
-        </div>
-        <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="200">
-          <a href="https://www.linkedin.com/in/harshita-chaturvedi-5522722b6/" target="_blank" rel="noopener"><div class="icon"><i class="icofont-brand-linkedin"></i></div></a>
-          <h4 class="title"><a href="https://www.linkedin.com/in/harshita-chaturvedi-5522722b6/" target="_blank" rel="noopener">LinkedIn</a></h4>
-          <p class="description" style="color:#fff;">Connect with me professionally</p>
-        </div>
-        <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="250">
-          <a href="mailto:harshita.chaturvedi2002@gmail.com"><div class="icon"><i class="icofont-envelope"></i></div></a>
-          <h4 class="title"><a href="mailto:harshita.chaturvedi2002@gmail.com">Email</a></h4>
-          <p class="description" style="color:#fff;">Reach out for opportunities & collaboration</p>
-        </div>
-      </div>
-    </div>
-  </section> <!--End Links Section -->
+  
 
 
   <!-- Start Contact Section -->
 
-  <section id="contacts" class="contact">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Contact</h2>
-      </div>
-
-      <div class="row mt-2">
-
-        <div class="col-md-6 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-map"></i>
-            <h3>Location</h3>
-            <p>Bharatpur, Rajasthan, India</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 mt-md-0 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-share-alt"></i>
-            <h3>Social Profiles</h3>
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/harshita-chaturvedi-5522722b6/" target="_blank" rel="noopener" class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
-              <a href="https://github.com/Harshi115" target="_blank" rel="noopener" class="github" aria-label="GitHub"><i class="bx bxl-github"></i></a>
-             <a href="mailto:harshita.chaturvedi2002@gmail.com" target="_blank" rel="noopener" class="google" aria-label="Email"><i class="bx bxl-google"></i></a>
-
-
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-envelope"></i>
-            <h3>Email</h3>
-            <p>harshita.chaturvedi2002@gmail.com</p>
-            
-          </div>
-        </div>
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-file"></i>
-            <h3>Résumé</h3>
-            <p><a href="https://drive.google.com/file/d/12tlcijEJiGDUxhW-vuMd7hvV72mzi8Py/view?usp=drivesdk" target="_blank" rel="noopener">View résumé (PDF)</a></p>
-          </div>
-        </div>
-      </div>
-      <!-- <div id="sfczmlqxr5caww28rswrt8849ghbekgnh3j" ></div><script type="text/javascript" src="https://counter1.stat.ovh/private/counter.js?c=zmlqxr5caww28rswrt8849ghbekgnh3j&down=async" async></script><noscript><a href="https://www.freecounterstat.com" title="free web counter"><img src="https://counter1.stat.ovh/private/freecounterstat.php?c=zmlqxr5caww28rswrt8849ghbekgnh3j" border="0" title="free web counter" alt="free web counter" style="visibility: none;"></a></noscript> -->
+  <section id="contacts" class="contact" aria-labelledby="contact-heading">
+  <div class="container section-wide ac-contact-page">
+    <div class="section-title"><h2>Contact</h2></div>
+    <div class="ac-contact-intro">
+      <div><h2 id="contact-heading">Let’s build something <span>together.</span></h2>
+      <p>Interested in working together, discussing a role, or exploring one of my projects? I’d love to hear from you.</p></div>
+      <div class="ac-location"><span class="ac-location-pin"><i class="ri-map-pin-2-line" aria-hidden="true"></i></span><div><span>Based in</span><strong>Bharatpur, Rajasthan · India</strong></div></div>
     </div>
-  </section>
+
+    <div class="ac-contact-grid">
+      <div class="ac-contact-methods">
+        <article class="ac-email-card ac-surface" aria-labelledby="email-heading">
+          <div class="ac-email-top"><span class="ac-contact-icon ac-email-icon"><i class="ri-mail-line" aria-hidden="true"></i></span><div class="ac-contact-orbit" aria-hidden="true"><span></span><span></span><i class="ri-send-plane-2-line"></i></div></div>
+          <h3 id="email-heading">Drop me an email</h3>
+          <p>Best for job opportunities, collaborations and detailed conversations.</p>
+          <a class="ac-email-address" id="contact-email" href="mailto:harshita.chaturvedi2002@gmail.com">harshita.chaturvedi2002@gmail.com</a>
+          <div class="ac-email-actions">
+            <a class="ac-primary-btn" href="mailto:harshita.chaturvedi2002@gmail.com"><i class="ri-send-plane-line" aria-hidden="true"></i> Compose email</a>
+            <button type="button" id="copy-contact-email" class="ac-secondary-btn" disabled><i class="ri-file-copy-line" aria-hidden="true"></i> Copy address</button>
+          </div>
+          <p class="ac-copy-feedback" id="contact-copy-status" role="status" aria-live="polite"></p>
+        </article>
+        <div class="ac-profile-grid">
+          <a class="ac-profile-card ac-surface" href="https://www.linkedin.com/in/harshita-chaturvedi-5522722b6/" target="_blank" rel="noopener noreferrer">
+            <span class="ac-profile-icon ac-linkedin"><i class="bx bxl-linkedin" aria-hidden="true"></i></span>
+            <div><h3>LinkedIn</h3><p>Connect professionally</p></div><i class="ri-arrow-right-up-line ac-card-arrow" aria-hidden="true"></i>
+          </a>
+          <a class="ac-profile-card ac-surface" href="https://github.com/Harshi115" target="_blank" rel="noopener noreferrer">
+            <span class="ac-profile-icon"><i class="bx bxl-github" aria-hidden="true"></i></span>
+            <div><h3>GitHub</h3><p>@Harshi115</p></div><i class="ri-arrow-right-up-line ac-card-arrow" aria-hidden="true"></i>
+          </a>
+          <a class="ac-profile-card ac-surface ac-resume-card" href="https://drive.google.com/file/d/12tlcijEJiGDUxhW-vuMd7hvV72mzi8Py/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
+            <span class="ac-profile-icon ac-resume"><i class="ri-file-text-line" aria-hidden="true"></i></span>
+            <div><h3>Résumé</h3><p>View my latest PDF résumé</p></div><i class="ri-arrow-right-up-line ac-card-arrow" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <article class="ac-message-card ac-surface" aria-labelledby="message-heading">
+        <div class="ac-message-heading"><span class="ac-contact-icon"><i class="ri-chat-3-line" aria-hidden="true"></i></span><div><h3 id="message-heading">Write a message</h3><p>Prepare an email in your browser.</p></div></div>
+        <form id="contact-draft-form">
+          <div class="ac-form-field">
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" type="text" placeholder="Job opportunity or project idea" required maxlength="120" autocomplete="off">
+          </div>
+          <div class="ac-form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="6" placeholder="Hi Harshita, I wanted to reach out about…" required maxlength="1500"></textarea>
+            <div class="ac-form-meta"><span>Tell me a little about what you have in mind.</span><span id="contact-message-count" aria-hidden="true">0 / 1500</span></div>
+          </div>
+          <button class="ac-primary-btn ac-submit-btn" type="submit" disabled><i class="ri-mail-send-line" aria-hidden="true"></i> Open email draft <i class="ri-arrow-right-line" aria-hidden="true"></i></button>
+          <p id="contact-draft-status" class="ac-form-status" role="status" aria-live="polite"></p>
+          <p class="ac-form-note"><i class="ri-information-line" aria-hidden="true"></i> This opens your email app with the message filled in. Nothing is submitted or stored here.</p>
+        </form>
+        <noscript><p class="ac-form-note">Enable JavaScript to prepare a draft, or use the direct email link.</p></noscript>
+      </article>
+    </div>
+  </div>
+</section>
 
   <!-- End Contact Section -->
 
@@ -656,6 +598,7 @@
   <script src="assets/vendor/typed.js/typed.min.js"></script>
   <!-- Original navigation, with the lightweight 3D and interaction enhancements -->
   <script src="assets/js/theme-playful.js"></script>
+  <script src="assets/js/about-contact.js"></script>
 
 </body>
 
