@@ -110,3 +110,13 @@ body>section>.container{padding:34px 0 52px;margin-inline:auto}
 @media(prefers-reduced-motion:reduce){.skill-chip,.education-node,.credential-card,#skill-inspector-symbol{transform:none!important;transition:none!important}.skill-particle,.edu-grade-track>span{animation:none!important}}
 
 body>section.section-show{overflow:visible}
+
+/* Explicit keyboard- and touch-friendly project actions */
+#portfolio .project-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;justify-content:center;align-items:center}
+#portfolio .project-action{display:inline-flex;align-items:center;gap:5px;padding:7px 10px;border:1px solid #31516b;border-radius:7px;font-size:12px;font-weight:600;color:#e4edf4;background:#092039;text-decoration:none;transition:background .18s,border-color .18s}
+#portfolio .project-action:hover,#portfolio .project-action:focus-visible{color:#fff;border-color:#12d640;background:#15344a;outline:none}
+#portfolio .project-action:focus-visible{outline:2px solid #12d640;outline-offset:3px}
+#portfolio .project-action.project-live{background:#123e36;color:#aaf4bd;border-color:#277c4b}
+#portfolio .project-source-status{font-size:11px;color:#a8b9c8;text-align:center;margin:8px 0 0}
+#portfolio .portfolio-wrap::before{display:none;pointer-events:none}
+#portfolio .portfolio-item{padding-bottom:8px}
