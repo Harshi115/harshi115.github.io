@@ -108,7 +108,7 @@
           <li><a href="#portfolio"> <span>Projects</span></a></li>
           <li><a href="#skills"> <span>Skills</span></a></li>
           <li><a href="https://drive.google.com/file/d/12tlcijEJiGDUxhW-vuMd7hvV72mzi8Py/view?usp=drivesdk" target="_blank" rel="noopener"> <span>Resume</span></a></li>
-          <li><a href="#contacts"> <span>Contact</span></a></li>
+
 
         </ul>
       </nav><!-- .nav-menu -->
@@ -205,17 +205,58 @@
     </div>
 
     <div class="ac-milestones" aria-label="Portfolio highlights">
-      <div class="ac-milestone ac-surface"><span class="ac-milestone-icon"><i class="ri-code-box-line" aria-hidden="true"></i></span><div><strong>13</strong><span>Featured projects</span></div></div>
+      <div class="ac-milestone ac-surface"><span class="ac-milestone-icon"><i class="ri-code-box-line" aria-hidden="true"></i></span><div><strong>12</strong><span>Featured projects</span></div></div>
       <div class="ac-milestone ac-surface"><span class="ac-milestone-icon"><i class="ri-award-line" aria-hidden="true"></i></span><div><strong>13</strong><span>Certifications</span></div></div>
       <div class="ac-milestone ac-surface"><span class="ac-milestone-icon"><i class="ri-book-open-line" aria-hidden="true"></i></span><div><strong>MCA</strong><span>Postgraduate degree</span></div></div>
     </div>
 
-    <div class="ac-approach">
-      <h3>How I approach a project</h3>
-      <div class="ac-approach-grid">
-        <article class="ac-approach-card ac-surface"><span class="ac-approach-icon"><i class="ri-pencil-ruler-2-line" aria-hidden="true"></i></span><h4>Understand &amp; design</h4><p>Start with the problem, the user journey and a clear plan for what the application needs to do.</p></article>
-        <article class="ac-approach-card ac-surface"><span class="ac-approach-icon"><i class="ri-stack-line" aria-hidden="true"></i></span><h4>Build &amp; integrate</h4><p>Develop reusable components, connect the data, and keep the experience responsive and maintainable.</p></article>
-        <article class="ac-approach-card ac-surface"><span class="ac-approach-icon"><i class="ri-rocket-line" aria-hidden="true"></i></span><h4>Test &amp; improve</h4><p>Check edge cases, refine interactions, deploy, and keep iterating as I learn.</p></article>
+    <div class="ac-products" aria-labelledby="product-showcase-heading">
+      <div class="ac-products-heading"><div><h3 id="product-showcase-heading">From code to products<span>.</span></h3><p>Explore an interactive preview, then launch the real application.</p></div><a class="ac-all-projects" href="#portfolio">All projects <i class="ri-arrow-right-line" aria-hidden="true"></i></a></div>
+      <div class="ac-product-studio ac-surface" data-product-studio>
+        <div class="ac-product-switch" role="group" aria-label="Choose a product to preview">
+          <button type="button" data-product-select="talentlane" aria-pressed="true" aria-controls="preview-talentlane"><span class="ac-product-icon ac-product-job"><i class="ri-briefcase-4-line" aria-hidden="true"></i></span><span><strong>TalentLane</strong><small>Recruitment platform</small></span><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
+          <button type="button" data-product-select="quickai" aria-pressed="false" aria-controls="preview-quickai"><span class="ac-product-icon ac-product-ai"><i class="ri-sparkling-2-line" aria-hidden="true"></i></span><span><strong>QuickAI</strong><small>AI productivity suite</small></span><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
+          <button type="button" data-product-select="cinescope" aria-pressed="false" aria-controls="preview-cinescope"><span class="ac-product-icon ac-product-film"><i class="ri-movie-2-line" aria-hidden="true"></i></span><span><strong>CineScope</strong><small>Movie discovery</small></span><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
+        </div>
+        <div class="ac-product-stage">
+          <article class="ac-product-panel" id="preview-talentlane" data-product-preview="talentlane">
+            <div class="ac-product-description"><div><h4>TalentLane</h4><p>A full-stack hiring workspace for job seekers and recruiters.</p></div><a href="https://talentlane-harshita.vercel.app/demo" target="_blank" rel="noopener noreferrer" class="ac-launch">Launch demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+            <div class="ac-mini-app ac-mini-jobs">
+              <div class="ac-app-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>TalentLane / Browse jobs</span><span class="ac-sample-label">Sample data</span></div>
+              <div class="ac-app-body">
+                <div class="ac-app-stat"><div><strong>Find your next role</strong><small>Try saving a job to your shortlist.</small></div><span class="ac-saved-count" aria-live="polite"><i class="ri-bookmark-line" aria-hidden="true"></i> <span data-preview-saved>0</span> saved</span></div>
+                <div class="ac-job-preview"><span class="ac-company-mark">NX</span><div><strong>Frontend Engineer</strong><small>Northstar Studio · Remote</small></div><button type="button" data-preview-save aria-pressed="false" aria-label="Save Frontend Engineer"><i class="ri-bookmark-line" aria-hidden="true"></i></button></div>
+                <div class="ac-job-preview"><span class="ac-company-mark ac-company-blue">JL</span><div><strong>Full-stack Developer</strong><small>Juniper Labs · Hybrid</small></div><button type="button" data-preview-save aria-pressed="false" aria-label="Save Full-stack Developer"><i class="ri-bookmark-line" aria-hidden="true"></i></button></div>
+                <div class="ac-job-preview"><span class="ac-company-mark ac-company-violet">OR</span><div><strong>Backend Engineer</strong><small>Orbit Systems · Remote</small></div><button type="button" data-preview-save aria-pressed="false" aria-label="Save Backend Engineer"><i class="ri-bookmark-line" aria-hidden="true"></i></button></div>
+              </div>
+            </div>
+            <div class="ac-product-tech"><span>React</span><span>Express</span><span>MongoDB</span><span>Clerk</span><a href="https://github.com/Harshi115/job-portal-full-stack" target="_blank" rel="noopener noreferrer">Source <i class="ri-github-line" aria-hidden="true"></i></a></div>
+          </article>
+          <article class="ac-product-panel" id="preview-quickai" data-product-preview="quickai" hidden>
+            <div class="ac-product-description"><div><h4>QuickAI</h4><p>A workspace for writing, images and résumé feedback.</p></div><a href="https://quick-ai-full-stack-3npm.vercel.app/" target="_blank" rel="noopener noreferrer" class="ac-launch">Launch app <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+            <div class="ac-mini-app ac-mini-ai">
+              <div class="ac-app-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>QuickAI / Tools</span><span class="ac-sample-label">Tool preview</span></div>
+              <div class="ac-app-body">
+                <div class="ac-app-stat"><div><strong>Choose a creative tool</strong><small>Explore what each tool is designed to do.</small></div><i class="ri-sparkling-2-line ac-preview-spark" aria-hidden="true"></i></div>
+                <div class="ac-mini-options" role="group" aria-label="Preview QuickAI tools"><button type="button" data-preview-tool="article" aria-pressed="true">Write article</button><button type="button" data-preview-tool="image" aria-pressed="false">Generate image</button><button type="button" data-preview-tool="resume" aria-pressed="false">Review résumé</button></div>
+                <div class="ac-ai-output" aria-live="polite"><span class="ac-product-icon ac-product-ai"><i class="ri-quill-pen-line" data-tool-icon aria-hidden="true"></i></span><div><strong data-tool-title>Article writer</strong><p data-tool-text>Choose a topic and length, then generate a structured article in the app.</p></div></div>
+              </div>
+            </div>
+            <div class="ac-product-tech"><span>React</span><span>PostgreSQL</span><span>Gemini</span><span>Cloudinary</span><a href="https://github.com/Harshi115/QUICK-AI-full-stack" target="_blank" rel="noopener noreferrer">Source <i class="ri-github-line" aria-hidden="true"></i></a></div>
+          </article>
+          <article class="ac-product-panel" id="preview-cinescope" data-product-preview="cinescope" hidden>
+            <div class="ac-product-description"><div><h4>CineScope</h4><p>A Python-powered movie discovery and recommendation app.</p></div><a href="https://movie-recommendation-system-yrehjy4lkuawzedbt2icug.streamlit.app/" target="_blank" rel="noopener noreferrer" class="ac-launch">Launch app <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+            <div class="ac-mini-app ac-mini-film">
+              <div class="ac-app-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>CineScope / Discover</span><span class="ac-sample-label">Curated examples</span></div>
+              <div class="ac-app-body">
+                <div class="ac-app-stat"><div><strong>What are you in the mood for?</strong><small>Select a genre to explore sample films.</small></div><i class="ri-movie-2-line ac-preview-spark" aria-hidden="true"></i></div>
+                <div class="ac-mini-options" role="group" aria-label="Example movie genres"><button type="button" data-preview-genre="scifi" aria-pressed="true">Sci-fi</button><button type="button" data-preview-genre="comedy" aria-pressed="false">Comedy</button><button type="button" data-preview-genre="thriller" aria-pressed="false">Thriller</button></div>
+                <div class="ac-film-results" data-preview-films aria-live="polite"><div><i class="ri-film-line" aria-hidden="true"></i><strong>Interstellar</strong><small>2014</small></div><div><i class="ri-film-line" aria-hidden="true"></i><strong>Arrival</strong><small>2016</small></div><div><i class="ri-film-line" aria-hidden="true"></i><strong>Inception</strong><small>2010</small></div></div>
+              </div>
+            </div>
+            <div class="ac-product-tech"><span>Python</span><span>Streamlit</span><span>scikit-learn</span><a href="https://github.com/Harshi115/movie-recommendation-system" target="_blank" rel="noopener noreferrer">Source <i class="ri-github-line" aria-hidden="true"></i></a></div>
+          </article>
+        </div>
       </div>
     </div>
   </div>
@@ -306,184 +347,108 @@
         </div>
       </div>
 
-      <div class="project-search-row"><label for="project-search-old" class="sr-only">Search projects</label><input type="search" id="project-search-old" placeholder="Search projects…" autocomplete="off"><span id="project-count-old" role="status">13 projects</span></div>
+      <div class="project-search-row"><label for="project-search-old" class="sr-only">Search projects</label><input type="search" id="project-search-old" placeholder="Search projects…" autocomplete="off"><span id="project-count-old" role="status">12 projects</span></div>
       <div class="row portfolio-container">
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" data-project="quickai" data-tech="React, Node.js, Express, PostgreSQL, Clerk, Gemini, Cloudinary, Vercel">
           <center><h4>QuickAI — Full-Stack AI SaaS Platform</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/quickai.jpg" class="img-fluid" alt="QuickAI live app screenshot">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/quickai.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://quick-ai-full-stack-4aae.vercel.app/" target="_blank" rel="noopener" title="Live Demo"><i class="bx bx-link-external"></i></a>
-                <a href="https://github.com/Harshi115/QUICK-AI-full-stack" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="https://quick-ai-full-stack-3npm.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Live demo: quickai"><i class="bx bx-link-external" aria-hidden="true"></i> Live demo</a><a href="projects/quickai.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: quickai"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/QUICK-AI-full-stack" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: quickai"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" data-project="photobooth" data-tech="HTML, CSS, JavaScript">
           <center><h4>PhotoBooth</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/photobooth.jpg" class="img-fluid" alt="PhotoBooth live app screenshot">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/photobooth .html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://harshi115.github.io/photobooth/" target="_blank" rel="noopener" title="Live Demo"><i class="bx bx-link-external"></i></a>
-                <a href="https://github.com/Harshi115/photobooth" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="https://harshi115.github.io/photobooth/" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Live demo: photobooth"><i class="bx bx-link-external" aria-hidden="true"></i> Live demo</a><a href="projects/photobooth .html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: photobooth"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/photobooth" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: photobooth"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" data-project="nova" data-tech="React, Vite, Groq, JavaScript">
           <center><h4>Nova AI Agent</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/nova-agent.jpg" class="img-fluid" alt="Nova AI Agent live app screenshot">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/nova-agent.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://unrivaled-monstera-6eca17.netlify.app/" target="_blank" rel="noopener" title="Live Demo"><i class="bx bx-link-external"></i></a>
-                <a href="https://github.com/Harshi115/Nova-agent" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="https://unrivaled-monstera-6eca17.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Live demo: nova"><i class="bx bx-link-external" aria-hidden="true"></i> Live demo</a><a href="projects/nova-agent.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: nova"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/Nova-agent" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: nova"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" data-project="model-bench" data-tech="Next.js, TypeScript, Gemini, Groq, Tailwind CSS, Vercel">
           <center><h4>AI Prompt Evaluator</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/ai-prompt-evaluator.jpg" class="img-fluid" alt="AI Prompt Evaluator live app screenshot">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/ai-prompt-evaluator.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://ai-prompt-evaluator-lovat.vercel.app" target="_blank" rel="noopener" title="Live Demo"><i class="bx bx-link-external"></i></a>
-                <a href="https://github.com/Harshi115/ai-prompt-evaluator" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="https://ai-prompt-evaluator-lovat.vercel.app" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Live demo: model-bench"><i class="bx bx-link-external" aria-hidden="true"></i> Live demo</a><a href="projects/ai-prompt-evaluator.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: model-bench"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/ai-prompt-evaluator" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: model-bench"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" data-project="vellum" data-tech="React, TypeScript, Tailwind CSS, GSAP, Framer Motion, Vercel">
           <center><h4>Vellum — Biotech Landing Page</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/vellum-bio.jpg" class="img-fluid" alt="Vellum biotech landing page live screenshot">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/vellum-bio.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://vellum-bio.vercel.app/" target="_blank" rel="noopener" title="Live Demo"><i class="bx bx-link-external"></i></a>
-                <a href="https://github.com/Harshi115/vellum-bio" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="https://vellum-bio.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Live demo: vellum"><i class="bx bx-link-external" aria-hidden="true"></i> Live demo</a><a href="projects/vellum-bio.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: vellum"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/vellum-bio" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: vellum"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-project" data-project="job-portal" data-tech="React, Node.js, Express, MongoDB, Clerk, Cloudinary">
-          <center><h4>Full-Stack Job Portal (MERN + Clerk &amp; Sentry)</h4></center>
+          <center><h4>TalentLane — Full-Stack Job Portal</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/job-portal.svg" class="img-fluid" alt="Job Portal project cover">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/jobportal.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://github.com/Harshi115/job-portal-full-stack" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="https://talentlane-harshita.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Live demo: TalentLane"><i class="bx bx-link-external" aria-hidden="true"></i> Live demo</a><a href="projects/jobportal.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: TalentLane"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/job-portal-full-stack" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: TalentLane"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project" data-project="movie-web" data-tech="Python, Django, HTML, CSS, JavaScript, SQLite, pandas">
-          <center><h4>Movie Recommender</h4></center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/movie-recommender.svg" class="img-fluid" alt="Movie Recommender project cover">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/movie recommender.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://github.com/Harshi115/Movie-Recommender" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
+
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-project" data-project="movie-ai" data-tech="Python, Streamlit, scikit-learn, pandas, NumPy">
           <center><h4>CineScope — Movie Recommendation System</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/movie-recommendation-system.svg" class="img-fluid" alt="Movie Recommendation System project cover">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/movie recommendation system.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://movie-recommendation-system-yrehjy4lkuawzedbt2icug.streamlit.app/" target="_blank" rel="noopener" title="Live Demo" aria-label="Live CineScope demo"><i class="bx bx-link-external"></i></a>
-                <a href="https://github.com/Harshi115/movie-recommendation-system" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="https://movie-recommendation-system-yrehjy4lkuawzedbt2icug.streamlit.app/" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Live demo: movie-ai"><i class="bx bx-link-external" aria-hidden="true"></i> Live demo</a><a href="projects/movie recommendation system.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: movie-ai"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/movie-recommendation-system" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: movie-ai"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-project" data-project="resume" data-tech="Python, scikit-learn, pandas, NumPy, SVM, JavaScript">
           <center><h4>Resume Section Classifier</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/resume-classifier.svg" class="img-fluid" alt="Resume Section Classifier project cover">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/resume.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://github.com/Harshi115/Resume-Section-Classifier" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-                <a href="demos/resumelens/index.html" target="_blank" rel="noopener" title="Live Demo" aria-label="Open ResumeLens live demo"><i class="bx bx-link-external"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="demos/resumelens/index.html" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Browser demo: resume"><i class="bx bx-link-external" aria-hidden="true"></i> Browser demo</a><a href="projects/resume.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: resume"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/Resume-Section-Classifier" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: resume"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-project" data-project="vista" data-tech="Python, JavaScript, PHP, MySQL, SpeechRecognition">
           <center><h4>VISTA — Voice, Image, Search &amp; Translation</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/vista.svg" class="img-fluid" alt="VISTA project cover">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/vista.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://github.com/Harshi115/VISTA" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="projects/vista.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: vista"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/VISTA" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: vista"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
+          <p class="project-source-status">Source project · no hosted demo</p>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-project" data-project="employee" data-tech="Java, Spring Boot, PostgreSQL, React">
           <center><h4>Employee Management System</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/employee-management.svg" class="img-fluid" alt="Employee Management System project cover">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/employee-management.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://github.com/Harshi115/Employee-Management-System" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="projects/employee-management.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: employee"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/Employee-Management-System" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: employee"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
+          <p class="project-source-status">Source project · no hosted demo</p>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-project" data-project="whisper" data-tech="Python, Streamlit, Whisper, Transformers.js, JavaScript, TextBlob">
           <center><h4>Whisper Studio</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/whisper.svg" class="img-fluid" alt="Whisper Transcription project cover">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/whisper.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://github.com/Harshi115/whisper-" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-                <a href="demos/whisper/index.html" target="_blank" rel="noopener" title="Live Demo" aria-label="Open Whisper Studio live demo"><i class="bx bx-link-external"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="demos/whisper/index.html" target="_blank" rel="noopener noreferrer" class="project-action project-live" title="Live Demo" aria-label="Browser demo: whisper"><i class="bx bx-link-external" aria-hidden="true"></i> Browser demo</a><a href="projects/whisper.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: whisper"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/whisper-" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: whisper"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
         </div>
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-project" data-project="sunflower" data-tech="Python, OpenCV, MediaPipe">
           <center><h4>Sunflower AR Effect</h4></center>
           <div class="portfolio-wrap">
             <img src="assets/img/project/sunflower-hand-gesture.svg" class="img-fluid" alt="Sunflower AR Effect project cover">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/sunflower-hand-gesture.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-                <a href="https://github.com/Harshi115/Sunflower-hand-gesture" target="_blank" rel="noopener" title="View on GitHub"><i class="bx bxl-github"></i></a>
-              </div>
-            </div>
           </div>
+          <div class="project-actions"><a href="projects/sunflower-hand-gesture.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" title="Project Details" class="project-action venobox" aria-label="Details: sunflower"><i class="bx bx-info-circle" aria-hidden="true"></i> Details</a><a href="https://github.com/Harshi115/Sunflower-hand-gesture" target="_blank" rel="noopener noreferrer" class="project-action" title="View on GitHub" aria-label="Source: sunflower"><i class="bx bxl-github" aria-hidden="true"></i> Source</a></div>
+          <p class="project-source-status">Source project · no hosted demo</p>
         </div>
       </div>
     </div>
