@@ -36,7 +36,7 @@
     const tools = {
       article: ['Article writer', 'Choose a topic and length, then generate a structured article in the app.', 'ri-quill-pen-line'],
       image: ['Image generator', 'Describe an image and choose a style to create a visual in the app.', 'ri-image-add-line'],
-      resume: ['Résumé reviewer', 'Upload a text-based PDF for feedback on structure, skills and clarity.', 'ri-file-text-line']
+      resume: ['Resume reviewer', 'Upload a text-based PDF for feedback on structure, skills and clarity.', 'ri-file-text-line']
     };
     studio.querySelectorAll('[data-preview-tool]').forEach(button => button.addEventListener('click', () => {
       const values = tools[button.dataset.previewTool];
