@@ -33,6 +33,7 @@
   <link href="assets/css/theme-playful.css" rel="stylesheet">
   <link href="assets/css/sections-plus.css" rel="stylesheet">
   <link href="assets/css/about-contact.css" rel="stylesheet">
+  <link href="assets/css/home-about-refresh.css" rel="stylesheet">
 
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -63,41 +64,8 @@
   <!-- End Google Tag Manager (noscript) -->
   <!-- ======= Header ======= -->
   <header id="header" class="header-tops">
-
-    <div class="container">
-
-
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <h1><a href="#header">Harshita Chaturvedi</a></h1>
-          <h2 style="color:#fff">I'm <span class="typing" style="color:#12D640">Software Engineer</span></h2>
-          <p class="hero-tagline" style="color:#c9d3dc;max-width:520px;margin-top:10px;font-size:16px;">Building full-stack &amp; AI-powered web apps — currently Software Engineer at Triaksha Automation Technologies.</p>
-        </div>
-        <div class="tech-playground" aria-labelledby="playground-title">
-          <div class="playground-top"><h3 id="playground-title">Tech playground</h3><button type="button" id="play-motion" aria-pressed="false" aria-label="Pause 3D animation" title="Pause animation">Ⅱ</button></div>
-          <div class="play-viewport" aria-hidden="true">
-            <div class="play-grid"></div>
-            <div class="play-orbit orbit-a"></div><div class="play-orbit orbit-b"></div>
-            <div class="play-stage">
-              <div class="play-cube">
-                <div class="cube-face cube-front"> &lt;/&gt; </div><div class="cube-face cube-back"> { } </div>
-                <div class="cube-face cube-right">JS</div><div class="cube-face cube-left">AI</div>
-                <div class="cube-face cube-top">+</div><div class="cube-face cube-bottom">_</div>
-              </div>
-            </div>
-            <span class="play-chip chip-a">React</span><span class="play-chip chip-b">Next.js</span><span class="play-chip chip-c">TypeScript</span>
-            <span class="play-spark spark-a"></span><span class="play-spark spark-b"></span><span class="play-spark spark-c"></span>
-          </div>
-          <div class="play-options" role="group" aria-label="Explore technology areas">
-            <button type="button" data-play="frontend" aria-pressed="true">Frontend</button>
-            <button type="button" data-play="backend" aria-pressed="false">Backend</button>
-            <button type="button" data-play="ai" aria-pressed="false">AI / ML</button>
-            <button type="button" data-play="data" aria-pressed="false">Data</button>
-          </div>
-          <div class="play-caption"><span id="play-description" aria-live="polite">React · Next.js · TypeScript</span><a href="#skills" class="play-skills">Explore skills <span aria-hidden="true">↗</span></a></div>
-        </div>
-      </div>
-
+  <div class="container home-shell">
+    <a class="home-mark" href="#header" aria-label="Harshita Chaturvedi home"><span class="home-monogram">hc<span>.</span></span><span class="home-mark-name">Harshita<br><small>Software Engineer</small></span></a>
       <nav class="nav-menu d-none d-lg-block">
         <ul>
           <li class="active"><a href="#header"> <span>Home</span></a></li>
@@ -112,21 +80,51 @@
 
         </ul>
       </nav><!-- .nav-menu -->
-
-      <div class="hero-cta" style="margin-top:25px;display:flex;gap:15px;flex-wrap:wrap;">
-        <a href="#portfolio" class="hero-cta-link" style="background:#12d640;color:#09203a;padding:12px 26px;border-radius:50px;font-weight:600;text-decoration:none;">View My Work</a>
-        <a href="#contacts" class="hero-cta-link" style="border:2px solid #12d640;color:#12d640;padding:10px 26px;border-radius:50px;font-weight:600;text-decoration:none;">Get In Touch</a>
+    <div class="hero-layout">
+      <div class="hero-copy">
+        <div class="hero-role home-only"><span></span> Software Engineer &amp; Full-stack Developer</div>
+        <h1><a href="#header"><span>Harshita</span> <span class="hero-surname">Chaturvedi<span class="hero-period">.</span></span></a></h1>
+        <h2 class="hero-headline home-only">I turn ideas into <em>working products.</em></h2>
+        <p class="hero-tagline home-only">I build full-stack web applications and AI-powered tools, connecting intuitive interfaces with reliable backends. Currently a Software Engineer at Triaksha Automation Technologies.</p>
+        <div class="hero-cta home-only">
+          <a href="#portfolio" class="hero-cta-link hero-primary">Explore my work <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          <a href="#contacts" class="hero-cta-link hero-secondary">Get in touch <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+        </div>
+        <div class="hero-social home-only social-links" aria-label="Professional profiles">
+          <a href="https://www.linkedin.com/in/harshita-chaturvedi-5522722b6/" target="_blank" rel="noopener noreferrer" class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/Harshi115" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="mailto:harshita.chaturvedi2002@gmail.com" class="google" aria-label="Email"><i class="ri-mail-line"></i></a>
+        </div>
       </div>
-
-      <div class="social-links">
-          <a href="https://www.linkedin.com/in/harshita-chaturvedi-5522722b6/" target="_blank" rel="noopener" class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
-          <a href="https://github.com/Harshi115" target="_blank" rel="noopener" class="github" aria-label="GitHub"><i class="bx bxl-github"></i></a>
-          <a href="mailto:harshita.chaturvedi2002@gmail.com" target="_blank" rel="noopener" class="google" aria-label="Email"><i class="bx bxl-google"></i></a>
-
+      <div class="hero-showcase home-only" data-hero-showcase aria-labelledby="hero-showcase-title">
+        <div class="showcase-head"><h3 id="hero-showcase-title">Built &amp; deployed</h3><a href="#portfolio">All projects <i class="ri-arrow-right-line" aria-hidden="true"></i></a></div>
+        <div class="showcase-scene" data-hero-scene>
+          <div class="showcase-orbit" aria-hidden="true"></div><div class="showcase-orbit showcase-orbit-two" aria-hidden="true"></div>
+          <div class="showcase-back showcase-back-left" aria-hidden="true"><img src="assets/img/project/quickai.jpg" alt=""></div>
+          <div class="showcase-back showcase-back-right" aria-hidden="true"><img src="assets/img/project/movie-recommendation-system-preview.jpg" alt=""></div>
+          <div class="showcase-screen" data-hero-screen>
+            <div class="showcase-window"><span class="showcase-dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-hero-window>TalentLane</span><i class="ri-global-line" aria-hidden="true"></i></div>
+            <a data-hero-image-link href="https://talentlane-harshita.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open TalentLane live demo"><img data-hero-image src="assets/img/project/job-portal-preview.jpg" alt="TalentLane application screenshot" width="1360" height="765"></a>
+            <div class="showcase-screen-info"><div><span data-hero-category>Full-stack recruitment</span><strong data-hero-title>TalentLane</strong></div><a data-hero-launch href="https://talentlane-harshita.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open TalentLane live demo"><i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+          </div>
+          <span class="showcase-spark showcase-spark-one" aria-hidden="true">✦</span><span class="showcase-spark showcase-spark-two" aria-hidden="true">✧</span>
+        </div>
+        <div class="showcase-select" role="group" aria-label="Select a project to preview">
+          <button type="button" data-hero-project="talentlane" aria-pressed="true"><img src="assets/img/project/job-portal-preview.jpg" alt=""><span>TalentLane</span></button>
+          <button type="button" data-hero-project="grill" aria-pressed="false"><img src="assets/img/project/grill-preview.jpg" alt=""><span>Grill</span></button>
+          <button type="button" data-hero-project="quickai" aria-pressed="false"><img src="assets/img/project/quickai.jpg" alt=""><span>QuickAI</span></button>
+          <button type="button" data-hero-project="cinescope" aria-pressed="false"><img src="assets/img/project/movie-recommendation-system-preview.jpg" alt=""><span>CineScope</span></button>
+        </div>
+        <div class="showcase-caption"><span data-hero-stack aria-live="polite">React · Node.js · MongoDB</span><a data-hero-open href="https://talentlane-harshita.vercel.app/" target="_blank" rel="noopener noreferrer">Launch app <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
       </div>
-
     </div>
-  </header><!-- End Header -->
+    <div class="home-bottom home-only">
+      <a href="#portfolio" class="home-stat"><strong>13</strong><span>Featured projects</span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+      <a href="#education" class="home-stat"><strong>MCA</strong><span>Banasthali Vidyapith</span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+      <a href="#skills" class="home-stat home-stat-stack"><strong>Full stack <span>×</span> AI</strong><span>Explore my skills</span><i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</header><!-- End Header -->
 
   <!-- ======= About Section ======= -->
   <section id="about" class="about" aria-labelledby="about-heading">
@@ -138,10 +136,10 @@
           <span class="ac-role"><span aria-hidden="true"></span> Software Engineer</span>
           <span class="ac-avatar" aria-hidden="true">HC<span></span></span>
         </div>
-        <h2 id="about-heading">Hi, I’m Harshita<span>.</span></h2>
-        <h3>Building thoughtful software, from idea to deployment.</h3>
-        <p>I’m a full-stack developer with an MCA from Banasthali Vidyapith. I enjoy turning complex requirements into intuitive web experiences, whether that means building a responsive frontend, designing a reliable API, or creating a CMS-powered application.</p>
-        <p>My projects also explore AI and machine learning, from movie recommendations and resume classification to speech-based tools. I like learning by building, testing, and making things a little better every day.</p>
+        <h2 id="about-heading">Hi, I’m Harshita.<br><span>I build things that work.</span></h2>
+        <p class="ac-story-lead">From frontend experiences to backend systems, I enjoy making complicated ideas feel simple.</p>
+        <p>I’m a full-stack developer with an MCA from Banasthali Vidyapith. My work spans responsive web applications, headless CMS platforms, REST APIs and database-backed features.</p>
+        <p>My curiosity for AI and machine learning led to projects in recommendations, document analysis, voice tools and interview coaching. I learn by building, testing and deploying.</p>
         <div class="ac-story-tags" aria-label="Professional interests">
           <span><i class="ri-code-s-slash-line" aria-hidden="true"></i> Full-stack development</span>
           <span><i class="ri-database-2-line" aria-hidden="true"></i> Headless CMS</span>
@@ -151,7 +149,7 @@
 
       <article class="ac-focus ac-surface" data-ac-focus data-focus="fullstack" aria-labelledby="focus-heading">
         <div class="ac-focus-head">
-          <div><h3 id="focus-heading">What I build</h3><p>Explore my three areas of interest.</p></div>
+          <div><h3 id="focus-heading">The stack behind my work</h3><p>Switch between my development areas.</p></div>
           <i class="ri-function-line ac-focus-mark" aria-hidden="true"></i>
         </div>
         <div class="ac-focus-controls" role="group" aria-label="Explore my development areas">
@@ -170,7 +168,7 @@
             <span class="ac-stack-orb ac-stack-orb-a" aria-hidden="true"></span><span class="ac-stack-orb ac-stack-orb-b" aria-hidden="true"></span>
           </div>
           <h4>End-to-end web applications</h4>
-          <p>Responsive interfaces, REST APIs and database-backed features that work together. Projects include Job Portal and QuickAI.</p>
+          <p>Responsive interfaces, REST APIs and database-backed features that work together. Projects include TalentLane, QuickAI and Grill.</p>
           <div class="ac-stack-chips"><span>React</span><span>Next.js</span><span>Node.js</span><span>MongoDB</span></div>
         </div>
         <div id="about-focus-cms" class="ac-focus-content" data-about-panel="cms" hidden>
@@ -198,7 +196,7 @@
             <span class="ac-stack-orb ac-stack-orb-a" aria-hidden="true"></span><span class="ac-stack-orb ac-stack-orb-b" aria-hidden="true"></span>
           </div>
           <h4>Intelligent applications</h4>
-          <p>Practical experiments in recommendations, text classification and speech processing. Explore CineScope, ResumeLens and Whisper Studio in my projects.</p>
+          <p>Practical experiments in recommendations, text classification and speech processing. Explore Grill, CineScope, ResumeLens and Whisper Studio in my projects.</p>
           <div class="ac-stack-chips"><span>Python</span><span>scikit-learn</span><span>NLP</span><span>Speech</span></div>
         </div>
       </article>
@@ -211,16 +209,19 @@
     </div>
 
     <div class="ac-products" aria-labelledby="product-showcase-heading">
-      <div class="ac-products-heading"><div><h3 id="product-showcase-heading">From code to products<span>.</span></h3><p>Explore an interactive preview, then launch the real application.</p></div><a class="ac-all-projects" href="#portfolio">All projects <i class="ri-arrow-right-line" aria-hidden="true"></i></a></div>
+      <div class="ac-products-heading"><div><h3 id="product-showcase-heading">Software you can try<span>.</span></h3><p>Explore real application screenshots and interactive sample workflows.</p></div><a class="ac-all-projects" href="#portfolio">All projects <i class="ri-arrow-right-line" aria-hidden="true"></i></a></div>
       <div class="ac-product-studio ac-surface" data-product-studio>
         <div class="ac-product-switch" role="group" aria-label="Choose a product to preview">
           <button type="button" data-product-select="talentlane" aria-pressed="true" aria-controls="preview-talentlane"><span class="ac-product-icon ac-product-job"><i class="ri-briefcase-4-line" aria-hidden="true"></i></span><span><strong>TalentLane</strong><small>Recruitment platform</small></span><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
+          <button type="button" data-product-select="grill" aria-pressed="false" aria-controls="preview-grill"><span class="ac-product-icon ac-product-grill"><i class="ri-chat-voice-line" aria-hidden="true"></i></span><span><strong>Grill</strong><small>Career coach</small></span><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
           <button type="button" data-product-select="quickai" aria-pressed="false" aria-controls="preview-quickai"><span class="ac-product-icon ac-product-ai"><i class="ri-sparkling-2-line" aria-hidden="true"></i></span><span><strong>QuickAI</strong><small>AI productivity suite</small></span><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
           <button type="button" data-product-select="cinescope" aria-pressed="false" aria-controls="preview-cinescope"><span class="ac-product-icon ac-product-film"><i class="ri-movie-2-line" aria-hidden="true"></i></span><span><strong>CineScope</strong><small>Movie discovery</small></span><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
         </div>
         <div class="ac-product-stage">
           <article class="ac-product-panel" id="preview-talentlane" data-product-preview="talentlane">
             <div class="ac-product-description"><div><h4>TalentLane</h4><p>A full-stack hiring workspace for job seekers and recruiters.</p></div><a href="https://talentlane-harshita.vercel.app/demo" target="_blank" rel="noopener noreferrer" class="ac-launch">Launch demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+            <div class="ac-preview-pair">
+              <figure class="ac-product-screen"><div class="ac-screen-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Live application</span><i class="ri-global-line" aria-hidden="true"></i></div><img src="assets/img/project/job-portal-preview.jpg" alt="TalentLane job portal live screenshot" loading="lazy" decoding="async"></figure>
             <div class="ac-mini-app ac-mini-jobs">
               <div class="ac-app-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>TalentLane / Browse jobs</span><span class="ac-sample-label">Sample data</span></div>
               <div class="ac-app-body">
@@ -230,10 +231,28 @@
                 <div class="ac-job-preview"><span class="ac-company-mark ac-company-violet">OR</span><div><strong>Backend Engineer</strong><small>Orbit Systems · Remote</small></div><button type="button" data-preview-save aria-pressed="false" aria-label="Save Backend Engineer"><i class="ri-bookmark-line" aria-hidden="true"></i></button></div>
               </div>
             </div>
+            </div>
             <div class="ac-product-tech"><span>React</span><span>Express</span><span>MongoDB</span><span>Clerk</span><a href="https://github.com/Harshi115/job-portal-full-stack" target="_blank" rel="noopener noreferrer">Source <i class="ri-github-line" aria-hidden="true"></i></a></div>
+          </article>
+          <article class="ac-product-panel" id="preview-grill" data-product-preview="grill" hidden>
+            <div class="ac-product-description"><div><h4>Grill</h4><p>A conversational workspace for resume feedback and interview preparation.</p></div><a href="https://grill-mu.vercel.app/" target="_blank" rel="noopener noreferrer" class="ac-launch">Launch app <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+            <div class="ac-preview-pair">
+              <figure class="ac-product-screen"><div class="ac-screen-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Live application</span><i class="ri-global-line" aria-hidden="true"></i></div><img src="assets/img/project/grill-preview.jpg" alt="Grill career coach live screenshot" loading="lazy" decoding="async"></figure>
+            <div class="ac-mini-app ac-mini-grill">
+              <div class="ac-app-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Grill / Career coach</span><span class="ac-sample-label">Sample preview</span></div>
+              <div class="ac-app-body">
+                <div class="ac-app-stat"><div><strong>What are you preparing for?</strong><small>Choose a sample workflow.</small></div><i class="ri-chat-voice-line ac-preview-spark" aria-hidden="true"></i></div>
+                <div class="ac-mini-options" role="group" aria-label="Preview Grill workflows"><button type="button" data-grill-preview="resume" aria-pressed="true">Resume match</button><button type="button" data-grill-preview="interview" aria-pressed="false">Mock interview</button><button type="button" data-grill-preview="letter" aria-pressed="false">Cover letter</button></div>
+                <div class="ac-ai-output" aria-live="polite"><span class="ac-product-icon ac-product-grill"><i class="ri-file-search-line" data-grill-icon aria-hidden="true"></i></span><div><strong data-grill-title>Resume match</strong><p data-grill-text>Paste a job description and attach your resume to compare requirements and identify missing keywords.</p></div></div>
+              </div>
+            </div>
+            </div>
+            <div class="ac-product-tech"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Gemini</span><a href="https://github.com/Harshi115/Grill" target="_blank" rel="noopener noreferrer">Source <i class="ri-github-line" aria-hidden="true"></i></a></div>
           </article>
           <article class="ac-product-panel" id="preview-quickai" data-product-preview="quickai" hidden>
             <div class="ac-product-description"><div><h4>QuickAI</h4><p>A workspace for writing, images and resume feedback.</p></div><a href="https://quick-ai-full-stack-3npm.vercel.app/" target="_blank" rel="noopener noreferrer" class="ac-launch">Launch app <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+            <div class="ac-preview-pair">
+              <figure class="ac-product-screen"><div class="ac-screen-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Live application</span><i class="ri-global-line" aria-hidden="true"></i></div><img src="assets/img/project/quickai.jpg" alt="QuickAI live screenshot" loading="lazy" decoding="async"></figure>
             <div class="ac-mini-app ac-mini-ai">
               <div class="ac-app-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>QuickAI / Tools</span><span class="ac-sample-label">Tool preview</span></div>
               <div class="ac-app-body">
@@ -242,10 +261,13 @@
                 <div class="ac-ai-output" aria-live="polite"><span class="ac-product-icon ac-product-ai"><i class="ri-quill-pen-line" data-tool-icon aria-hidden="true"></i></span><div><strong data-tool-title>Article writer</strong><p data-tool-text>Choose a topic and length, then generate a structured article in the app.</p></div></div>
               </div>
             </div>
+            </div>
             <div class="ac-product-tech"><span>React</span><span>PostgreSQL</span><span>Gemini</span><span>Cloudinary</span><a href="https://github.com/Harshi115/QUICK-AI-full-stack" target="_blank" rel="noopener noreferrer">Source <i class="ri-github-line" aria-hidden="true"></i></a></div>
           </article>
           <article class="ac-product-panel" id="preview-cinescope" data-product-preview="cinescope" hidden>
             <div class="ac-product-description"><div><h4>CineScope</h4><p>A Python-powered movie discovery and recommendation app.</p></div><a href="https://movie-recommendation-system-yrehjy4lkuawzedbt2icug.streamlit.app/" target="_blank" rel="noopener noreferrer" class="ac-launch">Launch app <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+            <div class="ac-preview-pair">
+              <figure class="ac-product-screen"><div class="ac-screen-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Live application</span><i class="ri-global-line" aria-hidden="true"></i></div><img src="assets/img/project/movie-recommendation-system-preview.jpg" alt="CineScope movie discovery live screenshot" loading="lazy" decoding="async"></figure>
             <div class="ac-mini-app ac-mini-film">
               <div class="ac-app-bar"><span class="ac-browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>CineScope / Discover</span><span class="ac-sample-label">Curated examples</span></div>
               <div class="ac-app-body">
@@ -253,6 +275,7 @@
                 <div class="ac-mini-options" role="group" aria-label="Example movie genres"><button type="button" data-preview-genre="scifi" aria-pressed="true">Sci-fi</button><button type="button" data-preview-genre="comedy" aria-pressed="false">Comedy</button><button type="button" data-preview-genre="thriller" aria-pressed="false">Thriller</button></div>
                 <div class="ac-film-results" data-preview-films aria-live="polite"><div><i class="ri-film-line" aria-hidden="true"></i><strong>Interstellar</strong><small>2014</small></div><div><i class="ri-film-line" aria-hidden="true"></i><strong>Arrival</strong><small>2016</small></div><div><i class="ri-film-line" aria-hidden="true"></i><strong>Inception</strong><small>2010</small></div></div>
               </div>
+            </div>
             </div>
             <div class="ac-product-tech"><span>Python</span><span>Streamlit</span><span>scikit-learn</span><a href="https://github.com/Harshi115/movie-recommendation-system" target="_blank" rel="noopener noreferrer">Source <i class="ri-github-line" aria-hidden="true"></i></a></div>
           </article>
@@ -569,6 +592,7 @@
   <!-- Original navigation, with the lightweight 3D and interaction enhancements -->
   <script src="assets/js/theme-playful.js"></script>
   <script src="assets/js/about-contact.js"></script>
+  <script src="assets/js/home-about-refresh.js"></script>
 
 </body>
 
