@@ -139,9 +139,12 @@
 #about .ac-focus-head{margin-bottom:18px}
 #about .ac-focus-head h3{font-size:22px}
 #about .ac-stack-scene{height:210px;background:radial-gradient(ellipse at center,rgba(var(--focus-rgb),.11),transparent 74%),#081826;border-color:#2b4655}
-#about .ac-stack-layers{width:240px;height:148px;transform:rotateZ(-9deg) rotateY(-17deg) rotateX(11deg)}
+#about .ac-stack-layers{width:240px;height:158px;transform:rotateZ(-9deg) rotateY(-17deg) rotateX(11deg)}
 #about .ac-focus:hover .ac-stack-layers{transform:rotateZ(-4deg) rotateY(-6deg) rotateX(4deg)}
-#about .ac-layer{width:202px;height:68px;border-radius:10px;box-shadow:7px 9px 0 #061522,8px 10px 0 rgba(var(--focus-rgb),.23),0 13px 24px #0005}
+#about .ac-layer{width:202px;height:50px;border-radius:10px;box-shadow:7px 9px 0 #061522,8px 10px 0 rgba(var(--focus-rgb),.23),0 13px 24px #0005}
+#about .ac-layer-back{top:108px}
+#about .ac-layer-middle{top:54px}
+#about .ac-layer-front{top:0}
 #about .ac-focus-controls button{padding:10px 7px;border-radius:7px}
 #about .ac-focus-content h4{font-size:18px}
 #about .ac-milestones{background:#081b2c;border:1px solid #2b465a;border-radius:12px;gap:0;margin:34px 0 40px;overflow:hidden}
@@ -166,8 +169,8 @@
 #about .ac-product-screen{margin:0;min-width:0;overflow:hidden;border:1px solid #3a586b;border-radius:12px;background:#0b2130;box-shadow:0 12px 30px #0004;display:flex;flex-direction:column}
 #about .ac-screen-bar{display:flex;align-items:center;justify-content:space-between;padding:11px 12px;background:#142c3e;border-bottom:1px solid #355368;color:#b7cbd7;font-size:11px}
 #about .ac-product-screen img{display:block;width:100%;height:auto;aspect-ratio:16/10;flex:1;min-height:0;object-fit:cover;object-position:top}
-#about .ac-preview-pair .ac-mini-app{box-shadow:none;min-width:0}
-#about .ac-preview-pair .ac-app-body{padding:16px}
+#about .ac-preview-pair .ac-mini-app{box-shadow:none;min-width:0;display:flex;flex-direction:column}
+#about .ac-preview-pair .ac-app-body{padding:16px;flex:1;display:flex;flex-direction:column;justify-content:center}
 #about .ac-mini-grill .ac-preview-spark{color:#a9ceff}
 #about .ac-mini-grill .ac-mini-options button[aria-pressed=true]{background:#253e61;border-color:#91bdf3;color:#deeaff}
 #about .ac-mini-grill .ac-ai-output{background:linear-gradient(135deg,#182d4b,#132b39);border-color:#3c537b}
