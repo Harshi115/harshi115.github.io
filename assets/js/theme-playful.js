@@ -151,7 +151,7 @@
   function cardTechs(card){return (card.dataset.tech || '').split(',').map(function(t){return t.trim().toLowerCase();});}
   function relevantProjects(name) {
     var key=name.toLowerCase();
-    if(key==='github'||key==='git')return projectCards.filter(function(card){return card.querySelector('a[title="View on GitHub"]');});
+    if(key==='github'||key==='git')return projectCards.filter(function(card){return Boolean(card.dataset.source);});
     if(key==='sql')return projectCards.filter(function(card){return cardTechs(card).some(function(t){return ['postgresql','mysql','sqlite'].includes(t);});});
     return projectCards.filter(function(card){return cardTechs(card).includes(key);});
   }

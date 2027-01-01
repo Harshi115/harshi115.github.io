@@ -120,3 +120,10 @@ body>section.section-show{overflow:visible}
 #portfolio .project-source-status{font-size:11px;color:#a8b9c8;text-align:center;margin:8px 0 0}
 #portfolio .portfolio-wrap::before{display:none;pointer-events:none}
 #portfolio .portfolio-item{padding-bottom:8px}
+
+/* Direct project launch: the title, preview and action are a single link. */
+#portfolio .project-card-link{display:block;color:inherit;text-decoration:none;border-radius:9px;outline-offset:5px}
+#portfolio .project-card-link:hover h4,#portfolio .project-card-link:focus-visible h4{color:#12d640}
+#portfolio .project-card-link:focus-visible{outline:2px solid #12d640}
+#portfolio .project-card-link:hover .project-live,#portfolio .project-card-link:focus-visible .project-live{background:#1a553f;border-color:#12d640;color:#fff}
+#portfolio .project-card-link:hover .portfolio-wrap,#portfolio .project-card-link:focus-visible .portfolio-wrap{box-shadow:0 12px 25px rgba(0,0,0,.32),0 0 0 1px rgba(18,214,64,.4)}
